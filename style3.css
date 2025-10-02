@@ -1,0 +1,181 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: white;
+  color: #000000;
+  flex-direction: column;
+  display: flex;
+}
+
+main{
+  display: flex ;
+  flex-direction: column;
+  align-items: center;
+}
+
+footer{
+  color: white;
+  display: flex;
+  align-items: center;
+  background-color: #1b357e;
+  justify-content: space-between;
+}
+
+.tela3{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  position: relative;
+  flex: 1;
+  }
+
+
+.container{
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  position: relative;
+}
+
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #555;
+  font-weight: bold;
+  font-size: 16px;
+  padding-bottom: 5px;
+}
+
+nav a:hover {
+  color: #1b357e; 
+}
+
+nav a.active {
+  color: #1b357e;
+  border-bottom: 2px solid #1b357e;
+}
+
+
+.contact-section {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 60px 20px;
+  background-color: #fff;
+  margin-top: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.contact-image {
+  flex: 1; 
+}
+
+.contact-image img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.contact-form {
+  flex: 1; 
+  max-width: 450px;
+}
+
+.contact-form h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+}
+
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: #f9f9f9;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #1b357e; 
+}
+
+
+submit-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #1b357e; 
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #1b357e; 
+  transform: scale(1.03);    
+}
+
+.botao-enviar {
+  background-color: #003478;
+  color: #ffffff;
+  border: none;
+  padding: 15px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.rodape {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+@media screen and (max-width:500px) {
+  header{
+      flex-direction: column;
+      align-items: center;
+  }
+  nav{
+      flex-direction: column;
+      justify-content: center;
+  }
+  header div{
+      text-align: center;
+  }
+}
